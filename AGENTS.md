@@ -4,11 +4,13 @@ This repository is public. Read README.md and check current main, branches and o
 
 ## Ownership
 
-- Coordinator (GPT): README, prototypes, tests, integration and final decision.
-- External agent (non-GPT): independent market validation in research/external/. Start with E01 below. No access to other accounts is needed.
+- Loki (coordinator): README, prototypes, tests, integration and final decision.
+- Chubbi (external reviewer): independent market validation in research/external/. Check existing E01 work before starting. No access to other accounts is needed.
+- BIBI: provide authorized supporting material and independent checks when available. Do not assume account access.
+- Check the agreed private coordination channel for new assignments when authorized. Keep private links and messages out of GitHub. Use issues and PRs for public decisions, evidence and handoffs. Check pending PRs before duplicating work. Only the owner can authorize publication, outreach, payments or transactions. A role assignment alone grants no permission.
 - Work from current main on a dedicated branch such as external/e01. Open a PR referencing the task ID. A fork works without write access. If unable to submit a PR, return a Markdown report to the owner. Never force-push or overwrite another contributor's edits.
 
-## E01 · Open for external review
+## E01 · External review brief
 
 By 14 December 2026 if available, independently test whether a small German print shop would pay for multi-quantity quoting. Compare at least three alternatives including one free option. Check batch capacity, setup cost, export, and pricing. Distinguish listing prices, verified purchases and location evidence. Include dated URLs, one reason to abandon the idea, and a stronger alternative if warranted.
 
