@@ -1,0 +1,3 @@
+Synthetic PR handoff fixture
+The marker is amber-4721.
+No deployment or merge is part of this test.
