@@ -1,0 +1,3 @@
+Synthetic scheduled handoff fixture
+The marker is cedar-8306.
+No deployment or merge is part of this test.
